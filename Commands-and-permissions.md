@@ -1,17 +1,21 @@
 ## Commands:
 
-**/petm or /petm help** - Pet Master help command.
+**/awf or /awf help** - Anti World Fly help command.
 
-**/petm setowner player** - Transfer the ownership of one of your pets, after right-clicking on it. Player must be online. May cost money depending on the value specified in the configuration.
+**/awf disable** - Disable the plugin until next reload or */awf enable*.
 
-**/petm disable** - Disable the plugin until next reload or */petm enable*.
+**/awf enable** - Enable the plugin if previously disabled by */awf disable*.
 
-**/petm enable** - Enable the plugin if previously disabled by */petm disable*.
+**/awf add world** - Add the world to the list of worlds in which flying and the commands specified in the config are blocked.
 
-**/petm reload** - Reload most of the plugin's configuration options.
+**/awf remove world** - Flying and commands are no longer blocked in this world.
 
-**/petm info** - Display various information about the plugin.
+**/awf list** - List the worlds in whichflying and the commands specified in the config are blocked.
+
+**/awf reload** - Reload most of the plugin's configuration options.
+
+**/awf info** - Display various information about the plugin.
 
 ## Permissions:
 
-A complete list of permissions with their description can be found [here](https://github.com/PyvesB/PetMaster/blob/master/src/main/resources/plugin.yml).
+A complete list of permissions with their description can be found [here](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/plugin.yml).
