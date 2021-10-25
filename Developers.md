@@ -11,6 +11,12 @@ The following steps are for the [Eclipse](https://eclipse.org/) development envi
 * To compile the plugin, in the *Package Explorer* window, right click on the imported project, then *Run As* -> *Maven Install*.
 * The plugin will be generated in the *target* folder of the project.
 
+The following steps are for the [Intellij](https://www.jetbrains.com/idea/) development environment.
+
+* Fork the repository by clicking on the *Fork* icon on the top right of the page. You can also simply clone or download it by going to the [main page](https://github.com/PyvesB/PetMaster).
+* In Intellij, go to *File* -> *Open...* then locate where you have saved PetMaster-master.
+* Everything else will set it's self up. Your all good to go!
+
 ***
 
 ### Listening to change ownership events
